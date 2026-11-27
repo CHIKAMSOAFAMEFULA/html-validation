@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break It, Fix It and Validate It</title>
+</head>
+
+<body>
+
+    <section id="topic">
+
+        <h1>Break It, Fix It and Validate It</h1>
+
+        <p>
+            In this exercise, you will break the HTML code, fix it
+            and validate it. You will be given a broken HTML code
+            and you will have to fix it and validate it using the
+            W3C validator.
+        </p>
+
+    </section>
+
+    <section id="form-section">
+        <h2>Form Section</h2>
+        <div class="form">
+
+            <form>
+
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                >
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section id="image-section">
+
+        <h2>Image with Alternative Text</h2>
+
+        <img
+            src="images/campus.jpg"
+            alt="A view of the university campus"
+        >
+
+        <p>
+            <a href="fixed.html">Back to Home</a>
+        </p>
+
+    </section>
+
+    <section id="explanation">
+
+        <h2>HTML Errors, Corrections and Explanations</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>S/N</th>
+                    <th>Problem</th>
+                    <th>Location</th>
+                    <th>Fix</th>
+                    <th>Why the Fix Matters</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Missing closing tags</td>
+                    <td>Inside the form section, after the submit button.</td>
+                    <td>Added the closing &lt;/form&gt; tag.</td>
+                    <td>Closing tags ensure that HTML elements are properly terminated and prevent unexpected document structure.</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Incorrect nesting</td>
+                    <td>Introduction section, main heading.</td>
+                    <td>Changed &lt;h1&gt;...&lt;/h3&gt; to &lt;h1&gt;...&lt;/h1&gt;.</td>
+                    <td>Correct nesting ensures that each HTML element is closed with its matching tag.</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Duplicate IDs</td>
+                    <td>Second section, previously using id="topic".</td>
+                    <td>Changed the second ID to id="form-section".</td>
+                    <td>Unique IDs prevent conflicts when CSS, JavaScript or links target specific elements.</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Image missing alternative text</td>
+                    <td>Image section, img element.</td>
+                    <td>Added alt="A view of the university campus".</td>
+                    <td>Alternative text helps screen readers describe meaningful images and provides a text alternative if an image cannot load.</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Broken relative link</td>
+                    <td>Image section, Back to Top link.</td>
+                    <td>Changed href="missing-page.html" to href="fixed.html".</td>
+                    <td>A valid link should lead to an existing page or resource so users can navigate without encountering broken links.</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Incorrect or missing form-label associations</td>
+                    <td>Form section, Name and Email labels and input fields.</td>
+                    <td>Added matching for="name" and id="name", and for="email" and id="email".</td>
+                    <td>Proper label associations improve accessibility and allow users to identify and interact with form fields more easily.</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>Incorrect heading hierarchy</td>
+                    <td>Introduction and image sections.</td>
+                    <td>Used h1 for the main page heading and h2 for section headings.</td>
+                    <td>A logical heading hierarchy makes the document easier to read and navigate, especially for screen-reader users.</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Missing document language</td>
+                    <td>Opening HTML element.</td>
+                    <td>Added lang="en" to the HTML element.</td>
+                    <td>The language attribute helps browsers and assistive technologies identify the language of the webpage.</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td>Missing document title</td>
+                    <td>Head section of the document.</td>
+                    <td>Added &lt;title&gt;Break It, Fix It and Validate It&lt;/title&gt;.</td>
+                    <td>The title identifies the webpage in browser tabs and helps users understand the page's content.</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</body>
+</html>
